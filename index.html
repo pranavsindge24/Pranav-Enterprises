@@ -3,199 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PRANAV ENTERPRISES | Quality & Speed Is Our Motto</title>
-    <meta name="description" content="Pranav Enterprises in Latur - Leading supplier of Electronics, Electricals, Chemicals, Furniture, Printing, Building & Sports materials.">
+    <title>PRANAV ENTERPRISE | Quality & Speed Is Our Motto</title>
+    <meta name="description" content="Pranav Enterprise in Latur - Leading supplier of Electronics, Electricals, Chemicals, Furniture, Printing, Building & Sports materials.">
     
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght=300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
-
-    <style>
-        :root {
-            --primary-red: #D32F2F;
-            --primary-blue: #1A237E;
-            --secondary-blue: #283593;
-            --white: #ffffff;
-            --light-bg: #f4f7f6;
-            --text-dark: #222;
-            --transition: all 0.3s ease;
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
-        html { scroll-behavior: smooth; }
-        body { line-height: 1.6; color: var(--text-dark); overflow-x: hidden; background-color: #fff; }
-
-        /* --- NAVIGATION --- */
-        nav {
-            background: var(--white);
-            height: 80px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 5%;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
-        }
-        .logo-container {
-            display: flex;
-            align-items: center;
-            text-decoration: none;
-        }
-        .logo-icon {
-            width: 45px;
-            height: 45px;
-            margin-right: 12px;
-        }
-        .logo-text { font-weight: 800; font-size: 1.4rem; color: var(--primary-red); letter-spacing: 0.5px; line-height: 1.2; }
-        .logo-text span { color: var(--primary-blue); display: block; font-size: 0.9rem; letter-spacing: 3px; }
-        
-        .nav-links { display: flex; list-style: none; }
-        .nav-links li a { text-decoration: none; color: var(--text-dark); font-weight: 600; margin-left: 25px; transition: var(--transition); font-size: 0.9rem; text-transform: uppercase; }
-        .nav-links li a:hover { color: var(--primary-red); }
-        .hamburger { display: none; cursor: pointer; font-size: 1.5rem; color: var(--primary-blue); }
-
-        /* --- HERO SECTION --- */
-        .hero {
-            height: 100vh;
-            background: linear-gradient(135deg, #1A237E 0%, #283593 50%, #D32F2F 100%);
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            color: var(--white);
-            padding: 0 20px;
-        }
-        .hero-logo {
-            width: 120px;
-            height: 120px;
-            margin-bottom: 20px;
-            filter: drop-shadow(0 5px 15px rgba(0,0,0,0.3));
-            background: rgba(255,255,255,0.9);
-            padding: 15px;
-            border-radius: 15px;
-        }
-        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; text-transform: uppercase; font-weight: 800; text-shadow: 2px 2px 10px rgba(0,0,0,0.3); }
-        .hero p { font-size: 1.4rem; font-style: italic; margin-bottom: 35px; font-weight: 300; letter-spacing: 1px; }
-        .hero-btns .btn { padding: 15px 35px; border-radius: 5px; text-decoration: none; font-weight: 700; margin: 10px; display: inline-block; transition: var(--transition); text-transform: uppercase; letter-spacing: 1px; }
-        .btn-call { background: var(--white); color: var(--primary-red); }
-        .btn-whatsapp { background: #25D366; color: white; }
-        .btn-call:hover { background: var(--primary-red); color: white; transform: translateY(-5px); }
-
-        /* --- TRUST BADGES --- */
-        .badges-container { display: flex; justify-content: center; flex-wrap: wrap; background: #fff; padding: 40px 0; border-bottom: 1px solid #eee; }
-        .badge-item { margin: 10px 40px; text-align: center; font-weight: 700; color: var(--primary-blue); font-size: 1rem; }
-        .badge-item i { display: block; font-size: 2.5rem; color: var(--primary-red); margin-bottom: 10px; }
-
-        /* --- SECTION GENERIC --- */
-        section { padding: 90px 10%; }
-        .section-title { text-align: center; margin-bottom: 60px; }
-        .section-title h2 { font-size: 2.6rem; color: var(--primary-blue); text-transform: uppercase; font-weight: 700; }
-        .section-title .underline { width: 70px; height: 5px; background: var(--primary-red); margin: 15px auto; border-radius: 10px; }
-
-        /* --- ABOUT --- */
-        .about-content { max-width: 900px; margin: 0 auto; text-align: center; }
-        .about-content h3 { color: var(--primary-red); font-size: 1.8rem; margin-bottom: 20px; }
-
-        /* --- PRODUCTS --- */
-        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
-        .product-card { 
-            background: var(--white); 
-            border-radius: 15px; 
-            text-align: center; 
-            box-shadow: 0 10px 25px rgba(0,0,0,0.05); 
-            transition: var(--transition); 
-            border: 1px solid #eee; 
-            position: relative; 
-            overflow: hidden; 
-            display: flex;
-            flex-direction: column;
-        }
-        .product-card:hover { transform: translateY(-10px); box-shadow: 0 15px 35px rgba(0,0,0,0.15); }
-        
-        .product-img-container {
-            width: 100%;
-            height: 200px;
-            overflow: hidden;
-            position: relative;
-        }
-        .product-img-container img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.5s ease;
-        }
-        .product-card:hover .product-img-container img {
-            transform: scale(1.1);
-        }
-        
-        /* Overlay icon style */
-        .product-card-icon {
-            position: absolute;
-            top: 180px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: var(--primary-red);
-            color: white;
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.2rem;
-            border: 3px solid white;
-            z-index: 2;
-        }
-
-        .product-info {
-            padding: 40px 25px 25px;
-            flex-grow: 1;
-        }
-        .product-info h3 { margin-bottom: 12px; color: var(--primary-blue); font-size: 1.3rem; }
-        .product-info p { font-size: 0.9rem; color: #666; }
-
-        /* --- WHY CHOOSE US --- */
-        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin-top: 20px; }
-        .feature-box { text-align: center; padding: 30px; background: var(--light-bg); border-radius: 10px; transition: 0.3s; }
-        .feature-box:hover { background: var(--primary-blue); color: #fff; }
-        .feature-box i { font-size: 2.5rem; color: var(--primary-red); margin-bottom: 15px; }
-        .feature-box:hover i { color: #fff; }
-        .feature-box h4 { margin-bottom: 10px; font-size: 1.2rem; }
-
-        /* --- CONTACT --- */
-        .contact-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 50px; }
-        .contact-info { background: var(--primary-blue); color: var(--white); padding: 50px; border-radius: 15px; }
-        .info-item { display: flex; align-items: flex-start; margin-bottom: 30px; }
-        .info-item i { font-size: 1.4rem; margin-right: 20px; color: var(--primary-red); background: white; padding: 12px; border-radius: 8px; }
-        .inquiry-form { background: #fff; padding: 50px; border-radius: 15px; box-shadow: 0 15px 40px rgba(0,0,0,0.1); border: 1px solid #eee; }
-        .form-group { margin-bottom: 20px; }
-        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 0.9rem; }
-        .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 14px; border: 1px solid #ddd; border-radius: 8px; outline: none; font-size: 1rem; }
-        .submit-btn { background: var(--primary-red); color: white; border: none; padding: 16px; border-radius: 8px; cursor: pointer; font-weight: 700; width: 100%; transition: var(--transition); letter-spacing: 1px; }
-        .submit-btn:hover { background: var(--primary-blue); transform: scale(1.02); }
-
-        /* --- FLOATING & FOOTER --- */
-        .floating-wa { position: fixed; bottom: 30px; right: 30px; background: #25D366; color: white; width: 65px; height: 65px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 35px; z-index: 1000; box-shadow: 0 5px 15px rgba(0,0,0,0.3); transition: 0.3s; }
-        .floating-call { position: fixed; bottom: 110px; right: 30px; background: var(--primary-blue); color: white; width: 65px; height: 65px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 28px; z-index: 1000; box-shadow: 0 5px 15px rgba(0,0,0,0.3); transition: 0.3s; }
-        .floating-wa:hover, .floating-call:hover { transform: scale(1.1); }
-        footer { background: #111; color: white; padding: 40px 10%; text-align: center; margin-top: 50px; }
-
-        @media (max-width: 768px) {
-            .nav-links { position: fixed; right: -100%; top: 80px; flex-direction: column; background: white; width: 100%; text-align: center; transition: 0.3s; box-shadow: 0 10px 10px rgba(0,0,0,0.1); }
-            .nav-links.active { right: 0; }
-            .nav-links li { margin: 15px 0; }
-            .hamburger { display: block; }
-            .hero h1 { font-size: 2.2rem; }
-            .hero p { font-size: 1.1rem; }
-            section { padding: 60px 5%; }
-        }
-    </style>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+    <div class="page-loader" aria-hidden="true">
+        <div class="loader-ring"></div>
+        <div class="loader-text">PRANAV ENTERPRISE</div>
+    </div>
+
+    <div class="scroll-progress" aria-hidden="true"></div>
 
     <nav>
         <a href="#home" class="logo-container">
@@ -207,7 +30,7 @@
                 <path d="M40 73 H95 V83 H40 V73Z" fill="#1A237E"/>
                 <path d="M40 88 H95 V98 H40 V88Z" fill="#1A237E"/>
             </svg>
-            <div class="logo-text">PRANAV <span>ENTERPRISES</span></div>
+            <div class="logo-text">PRANAV <span>ENTERPRISE</span></div>
         </a>
         <ul class="nav-links" id="navLinks">
             <li><a href="#home">Home</a></li>
@@ -222,6 +45,7 @@
     </nav>
 
     <section class="hero" id="home">
+        <canvas id="heroParticles" aria-hidden="true"></canvas>
         <svg class="hero-logo animate__animated animate__zoomIn" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M10 32 L50 2 L90 32 Z" fill="#D32F2F"/>
             <path d="M10 37 H95 V52 H32 V98 H10 V37Z" fill="#D32F2F"/>
@@ -230,11 +54,12 @@
             <path d="M40 73 H95 V83 H40 V73Z" fill="#1A237E"/>
             <path d="M40 88 H95 V98 H40 V88Z" fill="#1A237E"/>
         </svg>
-        <h1 class="animate__animated animate__fadeInDown">PRANAV ENTERPRISES</h1>
+        <h1 class="animate__animated animate__fadeInDown">PRANAV ENTERPRISE</h1>
         <p class="animate__animated animate__fadeInUp">"Quality & Speed Is Our Motto, We Are Second To None."</p>
         <div class="hero-btns animate__animated animate__fadeInUp">
             <a href="tel:+919423776961" class="btn btn-call"><i class="fas fa-phone"></i> Call Now</a>
-            <a href="https://wa.me/919423776961?text=Hello Pranav Enterprises, I want to enquire about products." class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+            <a href="https://wa.me/919423776961?text=Hello Pranav Enterprise, I want to enquire about products." class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+            <a href="mailto:vijaysindge@gmail.com" class="btn btn-email"><i class="fas fa-envelope"></i> Email Us</a>
         </div>
     </section>
 
@@ -252,7 +77,7 @@
         </div>
         <div class="about-content">
             <h3>Reliable Supply Solutions in Latur</h3>
-            <p>PRANAV ENTERPRISES is a premier multi-commodity supply house based in Latur. We bridge the gap between high-quality manufacturers and local consumers by providing a vast range of materials under one roof.</p>
+            <p>PRANAV ENTERPRISE is a premier multi-commodity supply house based in Latur. We bridge the gap between high-quality manufacturers and local consumers by providing a vast range of materials under one roof.</p>
             <br>
             <p>With deep roots in Latur, we understand the local requirements of businesses, contractors, and individuals. Our commitment to <strong>Speed and Quality</strong> ensures that your projects never stop due to a lack of materials.</p>
         </div>
@@ -279,12 +104,12 @@
 
             <div class="product-card">
                 <div class="product-img-container">
-                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=600&auto=format&fit=crop" alt="Industrial Electrical Supplies Wires and Components">
+                    <img src="https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?q=80&w=600&auto=format&fit=crop" alt="Premium Lighting Fixture Electrical Material">
                 </div>
                 <div class="product-card-icon"><i class="fas fa-plug"></i></div>
                 <div class="product-info">
                     <h3>Electrical Materials</h3>
-                    <p>Safety-certified wires, switches, industrial boards, and premium lighting solutions.</p>
+                    <p>Safety-certified wires, switches, industrial boards, and premium office name lighting solutions.</p>
                 </div>
             </div>
 
@@ -301,12 +126,12 @@
 
             <div class="product-card">
                 <div class="product-img-container">
-                    <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=600&auto=format&fit=crop" alt="Quality Furniture">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop" alt="Government Office Furniture Meeting Room">
                 </div>
                 <div class="product-card-icon"><i class="fas fa-chair"></i></div>
                 <div class="product-info">
                     <h3>Quality Furniture</h3>
-                    <p>Ergonomic office setups and durable home furniture designed for modern aesthetics.</p>
+                    <p>Government office setups and durable home furniture designed for modern aesthetics.</p>
                 </div>
             </div>
 
@@ -317,7 +142,7 @@
                 <div class="product-card-icon"><i class="fas fa-print"></i></div>
                 <div class="product-info">
                     <h3>Printing Services</h3>
-                    <p>Commercial grade printing for banners, professional cards, and institutional documents.</p>
+                    <p>Commercial grade printing for banners, professional cards, vinalfoam printing and institutional documents.</p>
                 </div>
             </div>
 
@@ -334,7 +159,7 @@
 
             <div class="product-card">
                 <div class="product-img-container">
-                    <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?q=80&w=600&auto=format&fit=crop" alt="Cricket Kits and Sports Gear Supplies">
+                    <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=600&auto=format&fit=crop" alt="Sports Playground Ground">
                 </div>
                 <div class="product-card-icon"><i class="fas fa-trophy"></i></div>
                 <div class="product-info">
@@ -352,6 +177,11 @@
         </div>
         <div class="features-grid">
             <div class="feature-box">
+                <i class="fas fa-file-contract"></i>
+                <h4>GeM, GST & MSME Registered</h4>
+                <p>We are also available on GeM portal, GST and MSME Registration company.</p>
+            </div>
+            <div class="feature-box">
                 <i class="fas fa-history"></i>
                 <h4>Fastest Response</h4>
                 <p>We believe in "Speed is our motto." No waiting for quotes or delivery.</p>
@@ -363,8 +193,8 @@
             </div>
             <div class="feature-box">
                 <i class="fas fa-map-marked-alt"></i>
-                <h4>Latur Local Expert</h4>
-                <p>Conveniently located to serve every corner of Latur district quickly.</p>
+                <h4>Maharashtra Local Expert</h4>
+                <p>Conveniently located to serve every corner of Maharashtra quickly.</p>
             </div>
             <div class="feature-box">
                 <i class="fas fa-award"></i>
@@ -404,6 +234,13 @@
                         +91 9423776961
                     </div>
                 </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <strong>Email:</strong><br>
+                        <a href="mailto:vijaysindge@gmail.com" style="color: white;">vijaysindge@gmail.com</a>
+                    </div>
+                </div>
             </div>
 
             <div class="inquiry-form">
@@ -436,27 +273,14 @@
     </section>
 
     <footer>
-        <p>&copy; 2024 PRANAV ENTERPRISES | Latur, Maharashtra.</p>
+        <p>&copy; 2024 PRANAV ENTERPRISE | Latur, Maharashtra.</p>
         <p style="font-size: 0.8rem; margin-top: 10px; opacity: 0.6;">Quality & Speed - We are Second to None.</p>
     </footer>
 
     <a href="tel:+919423776961" class="floating-call" title="Call Now"><i class="fas fa-phone"></i></a>
     <a href="https://wa.me/919423776961" class="floating-wa" title="WhatsApp Us"><i class="fab fa-whatsapp"></i></a>
+    <button class="back-to-top" type="button" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
 
-    <script>
-        function toggleMenu() { document.getElementById('navLinks').classList.toggle('active'); }
-        document.querySelectorAll('.nav-links li a').forEach(link => {
-            link.addEventListener('click', () => { document.getElementById('navLinks').classList.remove('active'); });
-        });
-
-        document.getElementById('contactForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            const name = document.getElementById('name').value;
-            const service = document.getElementById('service').value;
-            const msg = document.getElementById('message').value;
-            const whatsappMsg = `Hello Pranav Enterprises, I am ${name}. My Inquiry is for ${service}. Requirement Details: ${msg}`;
-            window.open(`https://wa.me/919423776961?text=${encodeURIComponent(whatsappMsg)}`, '_blank');
-        });
-    </script>
+    <script src="js/main.js"></script>
 </body>
 </html>
